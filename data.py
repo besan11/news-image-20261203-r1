@@ -21,16 +21,16 @@ TRIO = [
      "Boat from Senegal bound for Spain's Canary Islands; 395 aboard, 171 survived; toll confirmed overnight.",
      "REPORTED", "BBC · SENEGAL OFFICIALS", "boat", -17.0, 20.9),
     (3, "ASIA", "DIPLOMACY",
-     "Kim in Beijing for first state visit to China in 15 years",
-     "Xi welcomes Kim with a 21-gun salute; talks pledge closer economic ties; first such visit in 44 years by a North Korean leader.",
+     "Kim welcomed in Beijing on landmark state visit",
+     "Xi welcomes Kim with a 21-gun salute; first state visit of his rule, first by a North Korean leader since 1982.",
      "CONFIRMED", "XINHUA · AP · CCTV", "beijing", 116.4, 39.9),
 ]
 
 # Pictured stories 4-13 (two rows of five).
 PANELS = [
     (4, "ASIA", "PARLIAMENT",
-     "Lok Sabha passes delimitation bills, 363-166",
-     "850 seats, 33% women's quota; Rajya Sabha takes the bills up today.",
+     "Rajya Sabha takes up delimitation bills",
+     "Lok Sabha passed them 363-166 on 1 Dec: 850 seats, 33% women's quota.",
      "OFFICIAL", "PTI · ANI", "parliament", 77.2, 28.6),
     (5, "MIDDLE EAST", "LAW",
      "UN probe: Israel may have committed war crimes in Lebanon",
